@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agência Criativa Web | Design Digital</title>
+    <!-- Link para o seu arquivo CSS -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Criativa<span>Web</span></div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 1. Home: Banner de Boas-vindas -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Transformamos Ideias em Experiências Digitais</h1>
+                <p>Design moderno e focado em resultados para o seu negócio decolar.</p>
+                <a href="#contato" class="btn-principal">Começar Projeto</a>
+            </div>
+        </section>
+
+        <!-- 2. Sobre Nós -->
+        <section id="sobre" class="container">
+            <h2>Sobre Nós</h2>
+            <p>Somos uma agência apaixonada por criar soluções digitais que conectam marcas e pessoas. Nosso diferencial está na união entre criatividade técnica e estratégia visual.</p>
+        </section>
+
+        <!-- 3. Serviços (Layout com Grid) -->
+        <section id="servicos" class="container">
+            <h2>Nossos Serviços</h2>
+            <div class="grid-servicos">
+                <div class="card">
+                    <h3>Design Gráfico</h3>
+                    <p>Identidade visual, logotipos e materiais que comunicam a essência da sua marca.</p>
+                </div>
+                <div class="card">
+                    <h3>Desenvolvimento Web</h3>
+                    <p>Sites responsivos, rápidos e otimizados para converter visitantes em clientes.</p>
+                </div>
+                <div class="card">
+                    <h3>Branding</h3>
+                    <p>Estratégia completa para posicionar sua empresa como autoridade no mercado.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Depoimentos -->
+        <section id="depoimentos" class="container bg-light">
+            <h2>Depoimentos</h2>
+            <div class="flex-depoimentos">
+                <div class="depoimento-item">
+                    <p>"A Agência Criativa Web mudou nossa forma de vender online. O site é impecável!"</p>
+                    <span>- Carlos Mendes, Empresário</span>
+                </div>
+                <div class="depoimento-item">
+                    <p>"Atendimento excelente e entrega dentro do prazo. Super recomendo o trabalho."</p>
+                    <span>- Ana Paula, Marketing</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Contato -->
+        <section id="contato" class="container">
+            <h2>Contato</h2>
+            <div class="contato-container">
+                <div class="info-contato">
+                    <p>📍 Divinópolis, MG</p>
+                    <p>📞 (37) 9999-9999</p>
+                    <p>✉️ contato@criativaweb.com</p>
+                </div>
+                
+                <form id="form-contato">
+                    <input type="text" name="nome" placeholder="Seu Nome" required>
+                    <input type="email" name="email" placeholder="Seu E-mail" required>
+                    <textarea name="mensagem" placeholder="Como podemos ajudar?" rows="5" required></textarea>
+                    <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Agência Criativa Web. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
